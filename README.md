@@ -8,7 +8,7 @@ I enjoy exploring new technologies, developing practical projects and finding wa
 
 Currently focusing on Data Engineering, Analytics and Automation, while continuously improving my software development skills.
 
-[LinkedIn](www.linkedin.com/in/caiofelipez) · [Portfolio]() · [Email](mailto:caio.felip0407@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/caiofelipez) · [Portfolio]() · [Email](mailto:caio.felip0407@gmail.com)
 
 ---
 
