@@ -1,10 +1,14 @@
-# 👨🏻‍💻 Caio Felipe
+# 👨🏻‍💻Hi, I'm Caio Felipe
 
 ### Data | Automation | Software Development
 
-Sou formado em Técnico em Informática e interessado em tecnologia, desenvolvimento de software, análise de dados e automação de processos. Atualmente, estou aprofundando meus conhecimentos em Engenharia de Dados e desenvolvimento de soluções tecnológicas.
+I'm a technology enthusiast with a technical degree in Information Technology, interested in building solutions through data, software development and process automation.
 
-[LinkedIn](SEU_LINKEDIN) · [Portfolio](SEU_PORTFOLIO) · [Email](SEU_EMAIL)
+I enjoy exploring new technologies, developing practical projects and finding ways to turn complex processes into efficient solutions.
+
+Currently focusing on Data Engineering, Analytics and Automation, while continuously improving my software development skills.
+
+[LinkedIn](www.linkedin.com/in/caiofelipez) · [Portfolio]() · [Email](mailto:caio.felip0407@gmail.com)
 
 ---
 
@@ -20,14 +24,14 @@ Sou formado em Técnico em Informática e interessado em tecnologia, desenvolvim
 
 <p align="center">
   <img
-    height="165"
+    height="195"
     alt="GitHub Stats"
     src="https://github-stats-extended.vercel.app/api?username=caiofelipe04&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
   />
   <img
-    height="165"
+    height="195"
     alt="Top Languages"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=caiofelipe04&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=caiofelipe04&theme=tokyonight&custom_title=Tecnologias&langs_count=9"
   />
 </p>
 
