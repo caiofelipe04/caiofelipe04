@@ -1,75 +1,29 @@
-# Hi, I'm Caio Felipe 👋
+# 👨🏻‍💻 Caio Felipe
 
 ### Data | Automation | Software Development
 
-I'm a technology enthusiast with a technical degree in Information Technology, interested in building solutions through data, software development and process automation.
+Sou formado em Técnico em Informática e interessado em tecnologia, desenvolvimento de software, análise de dados e automação de processos. Atualmente, estou aprofundando meus conhecimentos em Engenharia de Dados e desenvolvimento de soluções tecnológicas.
 
-I enjoy exploring new technologies, developing practical projects and finding ways to turn complex processes into efficient solutions.
-
-Currently focusing on Data Engineering, Analytics and Automation, while continuously improving my software development skills.
-
-**🎓 Education:** Technical Degree in Information Technology
-
-**📍 Location:** Brazil
-
-[Portfolio](PORTFOLIO) · [LinkedIn](www.linkedin.com/in/caiofelipez) · [E-mail](mailto:caio.felip0407@gmail.com)
+[LinkedIn](SEU_LINKEDIN) · [Portfolio](SEU_PORTFOLIO) · [Email](SEU_EMAIL)
 
 ---
 
-## 🚀 Tech Stack
+## 🤖 Linguagens e Tecnologias
 
-**Programming Languages**
-- Python
-- SQL
-- JavaScript
-- Java
+<img src="https://skillicons.dev/icons?i=python,js,ts,react,java,html,css,docker,git,linux&theme=dark" />
 
-**Web Development**
-- HTML5
-- CSS3
-- React
-- TypeScript
-
-**Data & Business Intelligence**
-- SQL
-- Python
-- Looker Studio
-- Power BI
-- Microsoft Excel
-- Google Sheets
-
-**Tools & Infrastructure**
-- Git & GitHub
-- Docker
-- Linux
-- Windows
+**Data & BI:** SQL, Python, Looker Studio, Power BI, Excel e Google Sheets.
 
 ---
 
-## 💻 Featured Projects
+## 📊 GitHub Statistics
 
-### Operational Analytics Dashboard
-A project focused on organizing and visualizing operational data, transforming information into useful insights for business decision-making.
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=caiofelipe04&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
 
-**Technologies:** Google Sheets, Google Forms, Looker Studio.
-
-### Automation Projects
-Exploring process automation, data organization and integrations to reduce repetitive tasks and improve operational efficiency.
-
-**Technologies:** Python, APIs and other automation tools.
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=caiofelipe04&layout=compact&theme=tokyonight&hide_border=true"/>
+</div>
 
 ---
 
-## 📚 Currently Learning
-
-- Data Engineering
-- Python for Data Engineering
-- Advanced SQL
-- React & TypeScript
-- Docker
-- Power BI
-- Artificial Intelligence
-
----
-
-### Always learning. Always building. 🚀
+### 🚀 Always learning, always building.
