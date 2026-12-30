@@ -20,10 +20,16 @@ Sou formado em Técnico em Informática e interessado em tecnologia, desenvolvim
 
 <div align="center">
   <a href="https://github.com/caiofelipe04">
-    <img height="200" width="49%" src="https://github-stats-extended.vercel.app/api?username=caiofelipe04&show_icons=true&theme=tokyonight&hide_border=true" />
+    <img
+      width="420"
+      src="https://github-stats-extended.vercel.app/api?username=caiofelipe04&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true&card_width=420&line_height=30"
+    />
   </a>
   <a href="https://github.com/caiofelipe04">
-    <img height="180" width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=caiofelipe04&layout=compact&theme=tokyonight&hide_border=true" />
+    <img
+      width="420"
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=caiofelipe04&layout=compact&theme=tokyonight&hide_border=true&card_width=420&langs_count=6"
+    />
   </a>
 </div>
 
