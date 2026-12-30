@@ -19,9 +19,12 @@ Sou formado em Técnico em Informática e interessado em tecnologia, desenvolvim
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=caiofelipe04&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true" alt="GitHub Stats"/>
-
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=caiofelipe04&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <a href="https://github.com/caiofelipe04">
+    <img width="49%" src="https://github-stats-extended.vercel.app/api?username=caiofelipe04&show_icons=true&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/caiofelipe04">
+    <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=caiofelipe04&layout=compact&theme=tokyonight&hide_border=true" />
+  </a>
 </div>
 
 ---
