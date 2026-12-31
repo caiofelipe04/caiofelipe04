@@ -8,7 +8,7 @@ I enjoy exploring new technologies, developing practical projects and finding wa
 
 Currently focusing on Data Engineering, Analytics and Automation, while continuously improving my software development skills.
 
-[LinkedIn](https://www.linkedin.com/in/caiofelipez) · [Portfolio](https://caiox.netlify.app/) · [Email](mailto:caio.felip0407@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/caiofreitas-) · [Portfolio](https://caiox.netlify.app/) · [Email](mailto:caiofreitas.lab@gmail.com)
 
 ---
 
@@ -36,12 +36,12 @@ Currently focusing on Data Engineering, Analytics and Automation, while continuo
   <img
     height="195"
     alt="GitHub Stats"
-    src="https://github-stats-extended.vercel.app/api?username=caiofelipe04&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
+    src="https://github-stats-extended.vercel.app/api?username=caiofreitas-lab&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
   />
   <img
     height="195"
     alt="Top Languages"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=caiofelipe04&theme=tokyonight&custom_title=Tecnologias&langs_count=9"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=caiofreitas-lab&theme=tokyonight&custom_title=Tecnologias&langs_count=9"
   />
 </p>
 
