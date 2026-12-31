@@ -8,7 +8,7 @@ I enjoy exploring new technologies, developing practical projects and finding wa
 
 Currently focusing on Data Engineering, Analytics and Automation, while continuously improving my software development skills.
 
-[LinkedIn](https://www.linkedin.com/in/caiofreitas-lab) · [Portfolio](https://caiox.netlify.app/) · [Email](mailto:caiofreitas.lab@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/caiofreitas-lab) · [Portfolio](https://caiofreitas.com.br) · [Email](mailto:caiofreitas.lab@gmail.com)
 
 ---
 
