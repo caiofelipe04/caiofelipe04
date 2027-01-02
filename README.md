@@ -2,7 +2,7 @@
 
 ### Data | Automation | Software Development
 
-I'm a Bachelor's degree student in Information Systems at Santa Cecília University (UNISANTA), 2027–2030, with a technical degree in Information Technology, interested in building solutions through data, software development and process automation.
+I'm a Bachelor's degree student in Information Systems, with a technical degree in Information Technology, interested in building solutions through data, software development and process automation.
 
 I enjoy exploring new technologies, developing practical projects and finding ways to turn complex processes into efficient solutions.
 
