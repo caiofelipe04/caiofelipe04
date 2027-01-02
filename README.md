@@ -28,6 +28,7 @@ Currently focusing on Data Engineering, Analytics and Automation, while continuo
 </p>
 
 **Data & BI:** SQL, Python, Looker Studio, Power BI, Excel e Google Sheets.
+
 ---
 
 ## 📊 GitHub Statistics
